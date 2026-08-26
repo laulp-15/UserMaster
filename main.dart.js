@@ -82180,7 +82180,7 @@ var $async$uJ=A.Q(function(a,b){if(a===1)return A.M(b,r)
 for(;;)switch(s){case 0:q.al(new A.aio(q))
 s=2
 return A.R(A.nV(B.dc,null,t.z),$async$uJ)
-case 2:if(q.d.a.a==="usuario@gmail.com"&&q.e.a.a==="1234"){p=q.c
+case 2:if(q.d.a.a==="usuario@gmail.com"&&q.e.a.a==="contrase\xf1a123"){p=q.c
 p.toString
 o=t.X
 A.JW(p,"/dashboard",o,o)}else{q.al(new A.aip(q))
