@@ -25,7 +25,7 @@ class _LoginState extends State<Login> {
     await Future.delayed(const Duration(seconds: 2));
 
     if (emailController.text == 'usuario@gmail.com' &&
-        passwordController.text == '1234') {
+        passwordController.text == 'contraseña123') {
       Navigator.pushReplacementNamed(context, AppRoutes.dashboard);
     } else {
       setState(() {
